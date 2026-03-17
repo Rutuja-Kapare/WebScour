@@ -1,0 +1,4783 @@
+{
+  "shivaji": [
+    ["page_1.html", 9],
+    ["page_2.html", 4],
+    ["page_3.html", 9],
+    ["page_4.html", 9],
+    ["page_5.html", 6]
+  ],
+  "university": [
+    ["page_1.html", 25],
+    ["page_2.html", 16],
+    ["page_3.html", 25],
+    ["page_4.html", 25],
+    ["page_5.html", 18]
+  ],
+  "kolhapur": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "one": [
+    ["page_1.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4]
+  ],
+  "of": [
+    ["page_1.html", 99],
+    ["page_2.html", 49],
+    ["page_3.html", 99],
+    ["page_4.html", 99],
+    ["page_5.html", 52]
+  ],
+  "the": [
+    ["page_1.html", 18],
+    ["page_2.html", 11],
+    ["page_3.html", 18],
+    ["page_4.html", 18],
+    ["page_5.html", 16]
+  ],
+  "oldest": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "and": [
+    ["page_1.html", 58],
+    ["page_2.html", 38],
+    ["page_3.html", 58],
+    ["page_4.html", 58],
+    ["page_5.html", 49]
+  ],
+  "premier": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "universities": [
+    ["page_1.html", 3],
+    ["page_2.html", 3],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 3]
+  ],
+  "in": [
+    ["page_1.html", 7],
+    ["page_2.html", 4],
+    ["page_3.html", 7],
+    ["page_4.html", 7],
+    ["page_5.html", 10]
+  ],
+  "india": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 3]
+  ],
+  "a": [
+    ["page_1.html", 6],
+    ["page_2.html", 3],
+    ["page_3.html", 6],
+    ["page_4.html", 6],
+    ["page_5.html", 3]
+  ],
+  "to": [
+    ["page_1.html", 14],
+    ["page_2.html", 10],
+    ["page_3.html", 14],
+    ["page_4.html", 14],
+    ["page_5.html", 11]
+  ],
+  "content": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 2]
+  ],
+  "navigation": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "screen": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 4]
+  ],
+  "reader": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 4]
+  ],
+  "call": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "0231": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "2609000": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "contact": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "email": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "homeabout": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "us": [
+    ["page_1.html", 2],
+    ["page_2.html", 3],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 3]
+  ],
+  "about": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 2]
+  ],
+  "kolhapursuk": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "google": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "mapcontact": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "informationhow": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "reach": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "sukabout": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "authorities": [
+    ["page_1.html", 4],
+    ["page_2.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 4]
+  ],
+  "bodies": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "senatemanagement": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "councilacademic": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "councilboard": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "deansdeclaration": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "student": [
+    ["page_1.html", 5],
+    ["page_2.html", 3],
+    ["page_3.html", 5],
+    ["page_4.html", 5],
+    ["page_5.html", 3]
+  ],
+  "councilfaculties": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "faculty": [
+    ["page_1.html", 10],
+    ["page_2.html", 9],
+    ["page_3.html", 10],
+    ["page_4.html", 10],
+    ["page_5.html", 9]
+  ],
+  "science": [
+    ["page_1.html", 11],
+    ["page_2.html", 6],
+    ["page_3.html", 11],
+    ["page_4.html", 11],
+    ["page_5.html", 13]
+  ],
+  "technologyfaculty": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "commerce": [
+    ["page_1.html", 5],
+    ["page_2.html", 2],
+    ["page_3.html", 5],
+    ["page_4.html", 5],
+    ["page_5.html", 4]
+  ],
+  "managementfaculty": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "humanitiesfaculty": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "inter": [
+    ["page_1.html", 4],
+    ["page_2.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 4]
+  ],
+  "disciplinary": [
+    ["page_1.html", 4],
+    ["page_2.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 4]
+  ],
+  "studies": [
+    ["page_1.html", 5],
+    ["page_2.html", 4],
+    ["page_3.html", 5],
+    ["page_4.html", 5],
+    ["page_5.html", 4]
+  ],
+  "bos": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "under": [
+    ["page_1.html", 4],
+    ["page_2.html", 3],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 3]
+  ],
+  "technologyunder": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "managementunder": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "humanitiesunder": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "adhoc": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "board": [
+    ["page_1.html", 4],
+    ["page_2.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 4]
+  ],
+  "departments": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 2]
+  ],
+  "studiesfee": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "fixation": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "committee": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "vision": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "mission": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "goalshonble": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "chancellorhonble": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "vice": [
+    ["page_1.html", 6],
+    ["page_2.html", 3],
+    ["page_3.html", 6],
+    ["page_4.html", 6],
+    ["page_5.html", 3]
+  ],
+  "chancellor": [
+    ["page_1.html", 8],
+    ["page_2.html", 3],
+    ["page_3.html", 8],
+    ["page_4.html", 8],
+    ["page_5.html", 3]
+  ],
+  "deskhonble": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "provice": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 2]
+  ],
+  "deskformer": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "chancellorsorganization": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "structureuniversity": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "officersoffice": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "working": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "hoursuniversity": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "organogram": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "honble": [
+    ["page_1.html", 4],
+    ["page_2.html", 1],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 1]
+  ],
+  "statistical": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "informationholidays": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "2026": [
+    ["page_1.html", 4],
+    ["page_2.html", 1],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 1]
+  ],
+  "academics": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "academic": [
+    ["page_1.html", 3],
+    ["page_2.html", 1],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 1]
+  ],
+  "programs": [
+    ["page_1.html", 4],
+    ["page_2.html", 3],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 3]
+  ],
+  "list": [
+    ["page_1.html", 4],
+    ["page_2.html", 3],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 3]
+  ],
+  "offered": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "on": [
+    ["page_1.html", 12],
+    ["page_2.html", 2],
+    ["page_3.html", 12],
+    ["page_4.html", 12],
+    ["page_5.html", 3]
+  ],
+  "campusexplore": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "our": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "lifelong": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 3]
+  ],
+  "learning": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 3]
+  ],
+  "extensioncenter": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "for": [
+    ["page_1.html", 26],
+    ["page_2.html", 12],
+    ["page_3.html", 26],
+    ["page_4.html", 26],
+    ["page_5.html", 16]
+  ],
+  "community": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "developmentcenter": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "distance": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 2]
+  ],
+  "education": [
+    ["page_1.html", 7],
+    ["page_2.html", 2],
+    ["page_3.html", 7],
+    ["page_4.html", 7],
+    ["page_5.html", 3]
+  ],
+  "museum": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "v": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "s": [
+    ["page_1.html", 3],
+    ["page_2.html", 3],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 4]
+  ],
+  "khandekar": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "memorial": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "schools": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "campuscenters": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "chairssupport": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "services": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "instrumentation": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "centeruniversity": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "libraryuniversity": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "industry": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "interaction": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "celluniversity": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "presshealth": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "centerguest": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "housecomputer": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "centerinternet": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "unitcensus": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "data": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "research": [
+    ["page_1.html", 7],
+    ["page_2.html", 5],
+    ["page_3.html", 7],
+    ["page_4.html", 7],
+    ["page_5.html", 7]
+  ],
+  "workstation": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "syllabuslearning": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "outcomesother": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "courses": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "advanced": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "technology": [
+    ["page_1.html", 5],
+    ["page_2.html", 2],
+    ["page_3.html", 5],
+    ["page_4.html", 5],
+    ["page_5.html", 5]
+  ],
+  "centrespoken": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "tutorial": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "iit": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "bombay": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "new": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "governance": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "registrardirector": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "examinations": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "evaluationfinance": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "accounts": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "officermembers": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "act": [
+    ["page_1.html", 5],
+    ["page_2.html", 5],
+    ["page_3.html", 5],
+    ["page_4.html", 5],
+    ["page_5.html", 5]
+  ],
+  "documents": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "maharashtra": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "2016general": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "statutescircular": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "statutesamendment": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "mah": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "public": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "actordinancegazette": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "vc": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "postordinance": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "15": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "16eligibility": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "conditions": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "being": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "elected": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "nominated": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "or": [
+    ["page_1.html", 3],
+    ["page_2.html", 3],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 3]
+  ],
+  "co": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "optedstatute": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "regarding": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "empowered": [
+    ["page_1.html", 3],
+    ["page_2.html", 3],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 3]
+  ],
+  "autonomous": [
+    ["page_1.html", 4],
+    ["page_2.html", 3],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 3]
+  ],
+  "colleges": [
+    ["page_1.html", 4],
+    ["page_2.html", 2],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 2]
+  ],
+  "cluster": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "institution": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "grant": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "autonomy": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "affiliated": [
+    ["page_1.html", 3],
+    ["page_2.html", 1],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 1]
+  ],
+  "collegesuniform": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "statute": [
+    ["page_1.html", 12],
+    ["page_2.html", 12],
+    ["page_3.html", 12],
+    ["page_4.html", 12],
+    ["page_5.html", 12]
+  ],
+  "no": [
+    ["page_1.html", 8],
+    ["page_2.html", 7],
+    ["page_3.html", 8],
+    ["page_4.html", 8],
+    ["page_5.html", 7]
+  ],
+  "01": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "2018": [
+    ["page_1.html", 4],
+    ["page_2.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 4]
+  ],
+  "development": [
+    ["page_1.html", 7],
+    ["page_2.html", 4],
+    ["page_3.html", 7],
+    ["page_4.html", 7],
+    ["page_5.html", 4]
+  ],
+  "358uniform": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "02": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "director": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "national": [
+    ["page_1.html", 6],
+    ["page_2.html", 3],
+    ["page_3.html", 6],
+    ["page_4.html", 6],
+    ["page_5.html", 4]
+  ],
+  "service": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "361uniform": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "06": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "business": [
+    ["page_1.html", 4],
+    ["page_2.html", 3],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 3]
+  ],
+  "meeting": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "students": [
+    ["page_1.html", 13],
+    ["page_2.html", 10],
+    ["page_3.html", 13],
+    ["page_4.html", 13],
+    ["page_5.html", 10]
+  ],
+  "council": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "396uniformstatute": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "07": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "nns": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "ncc": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "sports": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "culture": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "activities": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "3942": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "no2": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "recovery3": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "no1": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "penalties19": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "no3": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "autonomous57": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "no4": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "meetings67": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "no5": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "grievance": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 2]
+  ],
+  "redressal": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 2]
+  ],
+  "cell125": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "election": [
+    ["page_1.html", 5],
+    ["page_2.html", 4],
+    ["page_3.html", 5],
+    ["page_4.html", 5],
+    ["page_5.html", 4]
+  ],
+  "gazette187": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "uniform": [
+    ["page_1.html", 4],
+    ["page_2.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 4]
+  ],
+  "statutenorms": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "procedure": [
+    ["page_1.html", 4],
+    ["page_2.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 4]
+  ],
+  "continuation": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "status": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "etc359": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "convocation360": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "uniformstatute": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "no03of2018": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "conferment": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "honorary": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "degrees395": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "no05of2018": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "function": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "duties": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "council472": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "statutes": [
+    ["page_1.html", 3],
+    ["page_2.html", 3],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 3]
+  ],
+  "2022": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "permission": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "transfer": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "management": [
+    ["page_1.html", 6],
+    ["page_2.html", 1],
+    ["page_3.html", 6],
+    ["page_4.html", 6],
+    ["page_5.html", 4]
+  ],
+  "college": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "institutiongazette": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "ext": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "no246convocationgazette": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "no260": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "procedures": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "conduct": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "meetings": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "document": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "citizen": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "charter": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "2022university": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "2017handbook": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "regulation": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "hand": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "book": [
+    ["page_1.html", 3],
+    ["page_2.html", 1],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 1]
+  ],
+  "regulations": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 2]
+  ],
+  "approved": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "by": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "committeesmaharashtra": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "2016uniform": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "statutenotification": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "ordersuniversity": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "teachers": [
+    ["page_1.html", 4],
+    ["page_2.html", 1],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 1]
+  ],
+  "framed": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "1974handbook": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "rules": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "policieshandbook": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "notifications": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "guidelines": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 2]
+  ],
+  "150": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "admission": [
+    ["page_1.html", 11],
+    ["page_2.html", 8],
+    ["page_3.html", 11],
+    ["page_4.html", 11],
+    ["page_5.html", 8]
+  ],
+  "pg": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "2025": [
+    ["page_1.html", 7],
+    ["page_2.html", 4],
+    ["page_3.html", 7],
+    ["page_4.html", 7],
+    ["page_5.html", 4]
+  ],
+  "2026ug": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "26distance": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "mode": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "cdoeonline": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "cdoe": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "phd": [
+    ["page_1.html", 6],
+    ["page_2.html", 2],
+    ["page_3.html", 6],
+    ["page_4.html", 6],
+    ["page_5.html", 2]
+  ],
+  "2026aicte": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "doctoral": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "fellow": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "adf": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "20222023scholarships": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "awards": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "prizes": [
+    ["page_1.html", 4],
+    ["page_2.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 4]
+  ],
+  "merit": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "scholarshipgovt": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "maharashtracentral": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "government": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "prize": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "shishyvruttishivaji": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "prizesshivaji": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "scholarshipresearch": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "sensitization": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "international": [
+    ["page_1.html", 4],
+    ["page_2.html", 3],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 3]
+  ],
+  "affairs": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "cellfee": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "structure": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "2026ugc": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "fee": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "refund": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "policy": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "2023": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "syllabuson": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "campus": [
+    ["page_1.html", 3],
+    ["page_2.html", 1],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 1]
+  ],
+  "facilities": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "boys": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "hostelgirls": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "hostelsports": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "facilitiesbbk": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "knowledge": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "resource": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "center": [
+    ["page_1.html", 5],
+    ["page_2.html", 3],
+    ["page_3.html", 5],
+    ["page_4.html", 5],
+    ["page_5.html", 3]
+  ],
+  "swayamscholarships": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "support": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 3]
+  ],
+  "schemescoachings": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "remedial": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "coachingi": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "coaching": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "department": [
+    ["page_1.html", 41],
+    ["page_2.html", 1],
+    ["page_3.html", 41],
+    ["page_4.html", 41],
+    ["page_5.html", 3]
+  ],
+  "developmentragging": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "prevention": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "2009student": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "councilstudent": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "order": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "conducting": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "electionstatute": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "5": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "functions": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "councilstatute": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "6": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "7": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 2]
+  ],
+  "nomination": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "scheme": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 3]
+  ],
+  "nssncc": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "subunitexaminations": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "examination": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "time": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "tableexamination": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "name": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "listsexamination": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "summaryhall": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "ticketsseating": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "arrangementsstudents": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "facilitation": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "centre": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "sfchow": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "get": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "marksheets": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "transcripts": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "mctc": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "digital": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "degreestudents": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "sfcstudent": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "portalcentral": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "placement": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "cellalumni": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "connect": [
+    ["page_1.html", 3],
+    ["page_2.html", 3],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 3]
+  ],
+  "portal": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 3]
+  ],
+  "alumni": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "associationalumni": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "registration": [
+    ["page_1.html", 3],
+    ["page_2.html", 1],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 1]
+  ],
+  "ph": [
+    ["page_1.html", 3],
+    ["page_2.html", 1],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 1]
+  ],
+  "d": [
+    ["page_1.html", 6],
+    ["page_2.html", 3],
+    ["page_3.html", 6],
+    ["page_4.html", 6],
+    ["page_5.html", 4]
+  ],
+  "processplagiarism": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "checkresearch": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "fellowship": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "drfresearch": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "topics": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "at": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "sukresearch": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "project": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "cornerintellectual": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "property": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "rights": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "cellph": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "registered": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "loginresearch": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "cell": [
+    ["page_1.html", 5],
+    ["page_2.html", 1],
+    ["page_3.html", 5],
+    ["page_4.html", 5],
+    ["page_5.html", 1]
+  ],
+  "rdccollege": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "sectionmajor": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "projects": [
+    ["page_1.html", 4],
+    ["page_2.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 4]
+  ],
+  "ongoing": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "projectsresearch": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "initiativesr": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "grants": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "externally": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "funded": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "journal": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "journalshumanities": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "social": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "journals": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "rgstcassistance": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "tothers": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "ordience": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "related": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "reseachawardspublicationsugc": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "fellowships": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "teaching": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "assistantships": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "guidelinesadvertisementsformsresult": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "appointments": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "various": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "funding": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "agency": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "schemes": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "iqac": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "internal": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "quality": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "assurance": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "cellnirf": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "submittedpolicies": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "auditsfeedback": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "action": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "taken": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "reportiqacnaaceuropean": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "union": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "projectself": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "study": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "report": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "4th": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "cycleuniversity": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "iiqa4th": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "cycle": [
+    ["page_1.html", 3],
+    ["page_2.html", 2],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 2]
+  ],
+  "naac": [
+    ["page_1.html", 4],
+    ["page_2.html", 2],
+    ["page_3.html", 4],
+    ["page_4.html", 4],
+    ["page_5.html", 2]
+  ],
+  "peer": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "team": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "report4th": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "accreditation": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "certificatepatent": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "details": [
+    ["page_1.html", 6],
+    ["page_2.html", 1],
+    ["page_3.html", 6],
+    ["page_4.html", 6],
+    ["page_5.html", 1]
+  ],
+  "2021academic": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "administrative": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "audit": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "aaaaqar": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "202324photo": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "galleryschool": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "nep": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "quick": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "links": [
+    ["page_1.html", 6],
+    ["page_2.html", 1],
+    ["page_3.html", 6],
+    ["page_4.html", 6],
+    ["page_5.html", 1]
+  ],
+  "online": [
+    ["page_1.html", 6],
+    ["page_2.html", 2],
+    ["page_3.html", 6],
+    ["page_4.html", 6],
+    ["page_5.html", 2]
+  ],
+  "receipt": [
+    ["page_1.html", 5],
+    ["page_2.html", 3],
+    ["page_3.html", 5],
+    ["page_4.html", 5],
+    ["page_5.html", 3]
+  ],
+  "how": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "make": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "paymentonline": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "feedbackold": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "syllabusgender": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "specific": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "initiatives": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "incubation": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "cellnep2020sukdisclosure": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "mandatory": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "disclosurepublic": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "selfdisclosure": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "select": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "agrochemicals": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "pest": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "biochemistry": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "biotechnology": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "botany": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "chemistry": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 3]
+  ],
+  "industrial": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "mba": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "unit": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "computer": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "economics": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "electronics": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "english": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "environmental": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "food": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "foreign": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "languages": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "geography": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "hindi": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "history": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "journalism": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "mass": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "communication": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "law": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "library": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "information": [
+    ["page_1.html", 3],
+    ["page_3.html", 3],
+    ["page_4.html", 3],
+    ["page_5.html", 2]
+  ],
+  "extension": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "marathi": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "mathematics": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "microbiology": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "music": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "dramatics": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "physics": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 2]
+  ],
+  "political": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "psychology": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "sociology": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "statistics": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "zoology": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "school": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "nanoscience": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "yashwantrao": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "chavan": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "rural": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "ugc": [
+    ["page_1.html", 3],
+    ["page_3.html", 3],
+    ["page_4.html", 3]
+  ],
+  "competitive": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "bbk": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "krc": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "affiliation": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "collaboration": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "web": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 2]
+  ],
+  "apps": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "exam": [
+    ["page_1.html", 6],
+    ["page_3.html", 6],
+    ["page_4.html", 6]
+  ],
+  "section": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "pgbutrphd": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "shri": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "acharya": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "devvrat": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "more": [
+    ["page_1.html", 10],
+    ["page_3.html", 10],
+    ["page_4.html", 10]
+  ],
+  "prof": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "dr": [
+    ["page_1.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4]
+  ],
+  "suresh": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "gosavi": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "ag": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "jyoti": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "p": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "jadhav": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "n": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "shinde": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "registrar": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "thesis": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "solar": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "energy": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "workshop": [
+    ["page_1.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4]
+  ],
+  "seminar": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "rain": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "water": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "harvesting": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "nad": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "shiv": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "dnyansagar": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "inrepository": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "suk": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "profile": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "edureform": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "bank": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "credit": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "nep2020": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "esamadhan": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "sukar": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "ncte": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "mous": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "msfda": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "circulars": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "news": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "events": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "seminars": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "helpdesk": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "imp": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "press": [
+    ["page_1.html", 7],
+    ["page_3.html", 7],
+    ["page_4.html", 7]
+  ],
+  "release": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "general": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "administration": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "finance": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "circular": [
+    ["page_1.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4]
+  ],
+  "two": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "days": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "symposium": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "entailed": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "left": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "behindrethinking": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "inclusion": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "dated": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "27th": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "28th": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "february2026": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "savitribai": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "phule": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "jayanti": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "paripatrak": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "03012026": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "monthly": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "innovation": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "challenge": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "november": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "60th": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "annual": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "conference": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "indian": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "econometric": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "society": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "ties": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "day": [
+    ["page_1.html", 3],
+    ["page_3.html", 3],
+    ["page_4.html", 3]
+  ],
+  "engagement": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "programme": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "all": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "subject": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "21st": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "gst": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "reforms": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "digitalization": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "ease": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "doing": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "marching": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "towards": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "viksit": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "bharat2047": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "understanding": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "is": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "1893": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "part": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "1": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "seismic": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "design": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "buildings": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "philosophy": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "key": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "changes": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "practical": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "application": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "organizes": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "symposia": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "budget": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "02nd": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "february": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "twodays": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "embracing": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "diversity": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "reimagining": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "inclusive": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "globalized": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "world": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "instructional": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "methods": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "pmusha": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "30th": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "31st": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "read": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "staff": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "others": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "link": [
+    ["page_1.html", 4],
+    ["page_3.html", 4],
+    ["page_4.html", 4]
+  ],
+  "system": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 1]
+  ],
+  "pms": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "parliament": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "eemployment": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "free": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 3]
+  ],
+  "dth": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "channel": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "important": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "note": [
+    ["page_1.html", 5],
+    ["page_3.html", 5],
+    ["page_4.html", 5]
+  ],
+  "141022": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "91022": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "61022": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "31022": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "11022": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "broucher": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "click": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "here": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "open": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "year": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "202627": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "bbamba": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "httpssukappsunishivajiacinapplicationforteacherreservationcelllogin": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "register": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "complaint": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "against": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "caste": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "based": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "discrimination": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "spec": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "abc": [
+    ["page_1.html", 3],
+    ["page_3.html", 3],
+    ["page_4.html", 3]
+  ],
+  "id": [
+    ["page_1.html", 3],
+    ["page_3.html", 3],
+    ["page_4.html", 3]
+  ],
+  "pending": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "submit": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "create": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "photo": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "week": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "page": [
+    ["page_1.html", 1],
+    ["page_2.html", 2],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "intake": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "capacity": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "2024": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "standard": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "operating": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "norms": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "recognition": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 4]
+  ],
+  "teacher": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "as": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 4]
+  ],
+  "guide": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "g": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "dual": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "degree": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "certificate": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "62": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "years": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "34": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "10": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "chairs": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "19": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "centers": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "853": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "acre": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "291": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "compiled": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "literature": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "chhatrapati": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "maharaj": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "gallery": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "right": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "intranet": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "recruitments": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "swami": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "vivekanand": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "yuva": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "suraksha": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "yojna": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "mobile": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "madhyamvidhya": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "media": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "spectrum": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "publications": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "other": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "tenders": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "quotations": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "archive": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "special": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "anti": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "ragging": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "millet": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "natures": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "crop": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "compilation": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "coffee": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "table": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "booksbirds": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "krantivan": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "documentary": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "hon": [
+    ["page_1.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2]
+  ],
+  "message": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "occasion": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "58th": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "foundation": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "t": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "shirkes": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "address": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "gender": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "picturesque": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "birds": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "powered": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "dream": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "y": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "terms": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "use": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "privacy": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "evisitors": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1]
+  ],
+  "177592135": [["page_1.html", 1]],
+  "top": [
+    ["page_1.html", 2],
+    ["page_2.html", 1],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "style": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "optionsiconcolor": [
+    ["page_1.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "show": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "bar": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "hide": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "layout": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "wide": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 2]
+  ],
+  "boxed": [
+    ["page_1.html", 1],
+    ["page_2.html", 1],
+    ["page_3.html", 1],
+    ["page_4.html", 1],
+    ["page_5.html", 1]
+  ],
+  "dark": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "light": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "default": [
+    ["page_1.html", 2],
+    ["page_2.html", 2],
+    ["page_3.html", 2],
+    ["page_4.html", 2],
+    ["page_5.html", 2]
+  ],
+  "error": [["page_2.html", 1]],
+  "not": [["page_2.html", 1]],
+  "foundone": [["page_2.html", 1]],
+  "skip": [
+    ["page_2.html", 2],
+    ["page_5.html", 2]
+  ],
+  "login": [
+    ["page_2.html", 1],
+    ["page_5.html", 1]
+  ],
+  "back": [["page_2.html", 1]],
+  "home": [["page_2.html", 1]],
+  "copyright": [
+    ["page_2.html", 1],
+    ["page_5.html", 1]
+  ],
+  "2019": [
+    ["page_2.html", 1],
+    ["page_5.html", 1]
+  ],
+  "optionscolor": [["page_2.html", 1]],
+  "177592138": [["page_3.html", 1]],
+  "177592140": [["page_4.html", 1]],
+  "screem": [["page_5.html", 1]],
+  "latest": [["page_5.html", 1]],
+  "10th": [["page_5.html", 1]],
+  "work": [["page_5.html", 2]],
+  "material": [["page_5.html", 1]],
+  "nonagricultural": [["page_5.html", 1]],
+  "second": [["page_5.html", 1]],
+  "nature": [["page_5.html", 1]],
+  "ejournal": [["page_5.html", 1]],
+  "first": [["page_5.html", 1]],
+  "current": [["page_5.html", 1]],
+  "applied": [["page_5.html", 1]],
+  "environment": [["page_5.html", 1]],
+  "c": [["page_5.html", 1]],
+  "r": [["page_5.html", 1]],
+  "entry": [["page_5.html", 1]],
+  "into": [["page_5.html", 1]],
+  "cultural": [["page_5.html", 1]],
+  "website": [["page_5.html", 4]],
+  "freecommercial": [["page_5.html", 1]],
+  "access": [["page_5.html", 4]],
+  "safa": [["page_5.html", 1]],
+  "httpsafareadersoftwareinformercom20": [["page_5.html", 1]],
+  "non": [["page_5.html", 1]],
+  "visual": [["page_5.html", 2]],
+  "desktop": [["page_5.html", 1]],
+  "nvda": [["page_5.html", 1]],
+  "httpwwwnvdaprojectorg": [["page_5.html", 1]],
+  "go": [["page_5.html", 1]],
+  "httpwwwsatogocomen": [["page_5.html", 1]],
+  "webanywhere": [["page_5.html", 1]],
+  "httpswebanywherecswashingtoneduwaphp": [["page_5.html", 1]],
+  "commercial": [["page_5.html", 5]],
+  "jaws": [["page_5.html", 1]],
+  "httpswwwfreedomscientificcomjawshqasp": [["page_5.html", 1]],
+  "supernova": [["page_5.html", 1]],
+  "httpswwwyourdolphincoukproductdetailaspid1": [["page_5.html", 1]],
+  "windoweyes": [["page_5.html", 2]],
+  "httpswwwgwmicrocomwindoweyes": [["page_5.html", 2]],
+  "speech": [["page_5.html", 4]],
+  "office": [["page_5.html", 1]],
+  "health": [["page_5.html", 1]],
+  "persons": [["page_5.html", 1]],
+  "with": [["page_5.html", 5]],
+  "disabilities": [["page_5.html", 1]],
+  "complies": [["page_5.html", 1]],
+  "consortium": [["page_5.html", 1]],
+  "w3c": [["page_5.html", 1]],
+  "accessibility": [["page_5.html", 1]],
+  "wcag": [["page_5.html", 1]],
+  "20": [["page_5.html", 1]],
+  "level": [["page_5.html", 1]],
+  "aa": [["page_5.html", 1]],
+  "this": [["page_5.html", 1]],
+  "will": [["page_5.html", 1]],
+  "enable": [["page_5.html", 1]],
+  "people": [["page_5.html", 2]],
+  "mobility": [["page_5.html", 1]],
+  "impairments": [["page_5.html", 2]],
+  "senior": [["page_5.html", 1]],
+  "citizens": [["page_5.html", 1]],
+  "using": [["page_5.html", 1]],
+  "assistive": [["page_5.html", 1]],
+  "technologies": [["page_5.html", 1]],
+  "such": [["page_5.html", 2]],
+  "software": [["page_5.html", 2]],
+  "accessible": [["page_5.html", 1]],
+  "different": [["page_5.html", 1]],
+  "dragon": [["page_5.html", 1]],
+  "naturally": [["page_5.html", 1]],
+  "speaking": [["page_5.html", 1]],
+  "well": [["page_5.html", 1]],
+  "available": [["page_5.html", 1]],
+  "windows": [["page_5.html", 2]],
+  "vista": [["page_5.html", 1]],
+  "systems": [["page_5.html", 1]],
+  "disclaimer": [["page_5.html", 1]]
+}
